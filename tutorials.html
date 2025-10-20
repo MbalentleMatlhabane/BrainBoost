@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrainBoost — Tutorials</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme theme--pastel">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="BrainBoost Logo" class="brand__logo">
+        <span class="brand__name">BrainBoost</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="tutorials.html" class="active">Tutorials</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="community.html">Community</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+    <h1 class="main-title">Tutorials</h1>
+    <p class="page-subtitle">Quick, focused lessons on HCI principles and web accessibility</p>
+      <img src="assets/tutorial.png" alt="Tutorials illustration" class="tutorials__banner">
+
+      <details class="accordion" open>
+        <summary class="accordion__summary">HCI: Usability Goals</summary>
+        <div class="accordion__content">
+          
+          <img src="assets/hci.png" alt="HCI illustration" class="tutorial__image">
+          <ul>
+            <li>Effectiveness</li>
+            <li>Efficiency</li>
+            <li>Safety</li>
+            <li>Utility</li>
+            <li>Learnability</li>
+            <li>Memorability</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary class="accordion__summary">WCAG Essentials</summary>
+        <div class="accordion__content">
+          
+          <img src="assets/wcag.png" alt="Accessibility illustration" class="tutorial__image">
+          <ul>
+            <li>Provide text alternatives</li>
+            <li>Ensure color contrast</li>
+            <li>Keyboard operability</li>
+            <li>Clear focus styles</li>
+            <li>Respect reduced-motion</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </main>
+
+  <footer class="footer"><p>© <span id="year"></span> BrainBoost</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

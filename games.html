@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrainBoost — Games</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme theme--pastel">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="index.html" class="brand">
+  <img src="assets/logo.png" alt="BrainBoost Logo" class="brand__logo">
+  <span class="brand__name">BrainBoost</span>
+</a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="tutorials.html">Tutorials</a></li>
+          <li><a href="games.html" class="active">Games</a></li>
+          <li><a href="community.html">Community</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+    <h1 class="main-title">Educational Games</h1>
+    <p class="page-subtitle">Learn HCI concepts through interactive quizzes and matching games</p>
+      <div class="game">
+        <h2>Quick Quiz: HCI Basics</h2>
+        <div id="quizContainer"></div>
+        <button id="startQuizBtn" class="btn btn--primary">Start Quiz</button>
+        <button id="resetQuizBtn" class="btn btn--ghost" disabled>Reset</button>
+        <p id="quizStatus" role="status"></p>
+      </div>
+
+      <div class="game">
+        <h2>Match: Principle → Example</h2>
+        <img src="assets/quiz.png" alt="Matching game illustration" class="game__image">
+        <div class="dnd">
+          <ul class="dnd__col dnd__col--left">
+            <li class="pill" draggable="true" data-key="feedback" tabindex="0">Feedback</li>
+            <li class="pill" draggable="true" data-key="consistency" tabindex="0">Consistency</li>
+            <li class="pill" draggable="true" data-key="constraints" tabindex="0">Constraints</li>
+          </ul>
+          <ul class="dnd__col dnd__col--right">
+            <li class="drop" data-accept="consistency" tabindex="0">Same icons behave the same</li>
+            <li class="drop" data-accept="constraints" tabindex="0">Disabled button until valid</li>
+            <li class="drop" data-accept="feedback" tabindex="0">Progress bar while uploading</li>
+          </ul>
+        </div>
+        <p id="dndStatus" role="status"></p>
+        <div class="game">
+  <h2>Match: Principle → Example</h2>
+  <div class="dnd">
+    <ul class="dnd__col dnd__col--left">
+      <li class="pill" draggable="true" data-key="feedback" tabindex="0">Feedback</li>
+      <li class="pill" draggable="true" data-key="consistency" tabindex="0">Consistency</li>
+      <li class="pill" draggable="true" data-key="constraints" tabindex="0">Constraints</li>
+    </ul>
+    <ul class="dnd__col dnd__col--right">
+      <li class="drop" data-accept="consistency" tabindex="0">Same icons behave the same</li>
+      <li class="drop" data-accept="constraints" tabindex="0">Disabled button until valid</li>
+      <li class="drop" data-accept="feedback" tabindex="0">Progress bar while uploading</li>
+    </ul>
+  </div>
+  <p id="dndStatus" role="status"></p>
+ 
+  <button id="resetDndBtn" class="btn btn--ghost">Play Again</button>
+</div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer"><p>© <span id="year"></span> BrainBoost</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
